@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "dataset_slug": "kmader/skin-cancer-mnist-ham10000",
+  "raw_data_dir": "/kaggle/input/skin-cancer-mnist-ham10000",
+  "total_images": 10015,
+  "total_lesions": 7470,
+  "splits": [
+    {
+      "split": "train",
+      "images": 7991,
+      "unique_lesions": 5976,
+      "akiec": 260,
+      "bcc": 424,
+      "bkl": 856,
+      "df": 97,
+      "mel": 877,
+      "nv": 5369,
+      "vasc": 108
+    },
+    {
+      "split": "val",
+      "images": 1025,
+      "unique_lesions": 747,
+      "akiec": 31,
+      "bcc": 47,
+      "bkl": 102,
+      "df": 9,
+      "mel": 134,
+      "nv": 678,
+      "vasc": 24
+    },
+    {
+      "split": "test",
+      "images": 999,
+      "unique_lesions": 747,
+      "akiec": 36,
+      "bcc": 43,
+      "bkl": 141,
+      "df": 9,
+      "mel": 102,
+      "nv": 658,
+      "vasc": 10
+    }
+  ]
+}

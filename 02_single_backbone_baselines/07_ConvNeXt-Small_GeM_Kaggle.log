@@ -1,0 +1,111 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+1. Ingesting and partitioning HAM10000 dataset...
+Split sizes -> Train: 7991 | Val: 1025 | Test: 999
+
+======================================================================
+  TRAINING ENGINE INITIALIZATION
+======================================================================
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [EP 01/45] Loss: 1.9689 | Acc: 0.0361 | Macro-F1: 0.0204 | MEL Rec: 0.0000 | NV Rec: 0.0000 | Time: 385s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.0283)*
+  [EP 02/45] Loss: 1.1349 | Acc: 0.0375 | Macro-F1: 0.0433 | MEL Rec: 0.0000 | NV Rec: 0.0000 | Time: 340s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.0404)*
+  [EP 03/45] Loss: 0.8230 | Acc: 0.1138 | Macro-F1: 0.1249 | MEL Rec: 0.0400 | NV Rec: 0.0923 | Time: 339s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.1193)*
+  [EP 04/45] Loss: 0.7080 | Acc: 0.5609 | Macro-F1: 0.3019 | MEL Rec: 0.2933 | NV Rec: 0.6704 | Time: 338s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.4314)*
+  [EP 05/45] Loss: 0.6461 | Acc: 0.6894 | Macro-F1: 0.4261 | MEL Rec: 0.6000 | NV Rec: 0.7834 | Time: 338s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.5577)*
+  [EP 06/45] Loss: 0.5990 | Acc: 0.7510 | Macro-F1: 0.5351 | MEL Rec: 0.7200 | NV Rec: 0.8060 | Time: 338s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.6431)*
+  [EP 07/45] Loss: 0.5602 | Acc: 0.8072 | Macro-F1: 0.6525 | MEL Rec: 0.8000 | NV Rec: 0.8456 | Time: 337s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.7299)*
+  [EP 08/45] Loss: 0.5359 | Acc: 0.8206 | Macro-F1: 0.6784 | MEL Rec: 0.8667 | NV Rec: 0.8456 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.7495)*
+  [EP 09/45] Loss: 0.5121 | Acc: 0.8380 | Macro-F1: 0.7128 | MEL Rec: 0.9067 | NV Rec: 0.8550 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.7754)*
+  [EP 10/45] Loss: 0.5014 | Acc: 0.8487 | Macro-F1: 0.7281 | MEL Rec: 0.8933 | NV Rec: 0.8625 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.7884)*
+  [EP 11/45] Loss: 0.4879 | Acc: 0.8768 | Macro-F1: 0.7470 | MEL Rec: 0.9067 | NV Rec: 0.8927 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8119)*
+  [EP 12/45] Loss: 0.4752 | Acc: 0.8835 | Macro-F1: 0.7431 | MEL Rec: 0.8933 | NV Rec: 0.9021 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8133)*
+  [EP 13/45] Loss: 0.4722 | Acc: 0.8862 | Macro-F1: 0.7482 | MEL Rec: 0.8933 | NV Rec: 0.9077 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8172)*
+  [EP 14/45] Loss: 0.4606 | Acc: 0.8956 | Macro-F1: 0.7686 | MEL Rec: 0.9067 | NV Rec: 0.9115 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8321)*
+  [EP 15/45] Loss: 0.4488 | Acc: 0.8983 | Macro-F1: 0.7687 | MEL Rec: 0.8933 | NV Rec: 0.9171 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8335)*
+  [EP 16/45] Loss: 0.4459 | Acc: 0.9076 | Macro-F1: 0.7723 | MEL Rec: 0.8933 | NV Rec: 0.9303 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8400)*
+  [EP 17/45] Loss: 0.4357 | Acc: 0.9063 | Macro-F1: 0.7681 | MEL Rec: 0.8933 | NV Rec: 0.9303 | Time: 335s
+  [EP 18/45] Loss: 0.4257 | Acc: 0.9103 | Macro-F1: 0.7673 | MEL Rec: 0.8667 | NV Rec: 0.9379 | Time: 336s
+  [EP 19/45] Loss: 0.4286 | Acc: 0.9116 | Macro-F1: 0.7695 | MEL Rec: 0.8533 | NV Rec: 0.9416 | Time: 336s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8406)*
+  [EP 20/45] Loss: 0.4244 | Acc: 0.9143 | Macro-F1: 0.7733 | MEL Rec: 0.8400 | NV Rec: 0.9454 | Time: 335s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8438)*
+  [EP 21/45] Loss: 0.4137 | Acc: 0.9143 | Macro-F1: 0.7700 | MEL Rec: 0.8133 | NV Rec: 0.9492 | Time: 335s
+  [EP 22/45] Loss: 0.4207 | Acc: 0.9143 | Macro-F1: 0.7787 | MEL Rec: 0.8267 | NV Rec: 0.9473 | Time: 335s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8465)*
+  [EP 23/45] Loss: 0.4068 | Acc: 0.9157 | Macro-F1: 0.8095 | MEL Rec: 0.8267 | NV Rec: 0.9473 | Time: 335s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8626)*
+  [EP 24/45] Loss: 0.4060 | Acc: 0.9197 | Macro-F1: 0.8149 | MEL Rec: 0.8267 | NV Rec: 0.9510 | Time: 335s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8673)*
+  [EP 25/45] Loss: 0.4085 | Acc: 0.9183 | Macro-F1: 0.8146 | MEL Rec: 0.8133 | NV Rec: 0.9510 | Time: 335s
+  [EP 26/45] Loss: 0.4014 | Acc: 0.9183 | Macro-F1: 0.8146 | MEL Rec: 0.8133 | NV Rec: 0.9510 | Time: 335s
+  [EP 27/45] Loss: 0.4043 | Acc: 0.9143 | Macro-F1: 0.8128 | MEL Rec: 0.7867 | NV Rec: 0.9492 | Time: 334s
+  [EP 28/45] Loss: 0.3962 | Acc: 0.9157 | Macro-F1: 0.8193 | MEL Rec: 0.7733 | NV Rec: 0.9548 | Time: 335s
+    *BEST MULTI-SCALE MODEL SAVED (Composite: 0.8675)*
+  [EP 29/45] Loss: 0.3965 | Acc: 0.9157 | Macro-F1: 0.8181 | MEL Rec: 0.7733 | NV Rec: 0.9567 | Time: 335s
+  [EP 30/45] Loss: 0.3939 | Acc: 0.9143 | Macro-F1: 0.8173 | MEL Rec: 0.7733 | NV Rec: 0.9548 | Time: 334s
+  [EP 31/45] Loss: 0.3928 | Acc: 0.9143 | Macro-F1: 0.8158 | MEL Rec: 0.7467 | NV Rec: 0.9567 | Time: 334s
+  [EP 32/45] Loss: 0.3903 | Acc: 0.9157 | Macro-F1: 0.8182 | MEL Rec: 0.7600 | NV Rec: 0.9548 | Time: 334s
+  [EP 33/45] Loss: 0.3898 | Acc: 0.9143 | Macro-F1: 0.7839 | MEL Rec: 0.7467 | NV Rec: 0.9567 | Time: 334s
+  [EP 34/45] Loss: 0.3894 | Acc: 0.9130 | Macro-F1: 0.7799 | MEL Rec: 0.7333 | NV Rec: 0.9567 | Time: 333s
+  [EP 35/45] Loss: 0.3889 | Acc: 0.9157 | Macro-F1: 0.7838 | MEL Rec: 0.7333 | NV Rec: 0.9567 | Time: 334s
+  [EP 36/45] Loss: 0.3861 | Acc: 0.9157 | Macro-F1: 0.7849 | MEL Rec: 0.7067 | NV Rec: 0.9605 | Time: 334s
+  [EP 37/45] Loss: 0.3815 | Acc: 0.9143 | Macro-F1: 0.7873 | MEL Rec: 0.7067 | NV Rec: 0.9586 | Time: 334s
+  [EP 38/45] Loss: 0.3849 | Acc: 0.9157 | Macro-F1: 0.7896 | MEL Rec: 0.7067 | NV Rec: 0.9605 | Time: 334s
+  [EP 39/45] Loss: 0.3870 | Acc: 0.9170 | Macro-F1: 0.7928 | MEL Rec: 0.7200 | NV Rec: 0.9605 | Time: 334s
+  [EP 40/45] Loss: 0.3840 | Acc: 0.9157 | Macro-F1: 0.7898 | MEL Rec: 0.7067 | NV Rec: 0.9623 | Time: 334s
+  EarlyStop triggered!
+
+======================================================================
+  FINAL EVALUATION: 10-CROP TTA + LESION AGGREGATION
+======================================================================
+
+[FINAL LESION-LEVEL BENCHMARK RESULTS]
+Overall Accuracy: 0.9183 | Macro-F1: 0.8268
+
+              precision    recall  f1-score   support
+
+       akiec       0.76      0.85      0.80        26
+         bcc       0.82      0.96      0.89        28
+         bkl       0.96      0.77      0.86        88
+          df       1.00      0.50      0.67         6
+         mel       0.66      0.71      0.68        58
+          nv       0.96      0.97      0.96       533
+        vasc       1.00      0.88      0.93         8
+
+    accuracy                           0.92       747
+   macro avg       0.88      0.81      0.83       747
+weighted avg       0.92      0.92      0.92       747
+
+All operations complete. Confusion matrix saved to: /kaggle/working/convnext_multiscale_gem_cm.png
+/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 39883 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 369868 bytes to __results__.html

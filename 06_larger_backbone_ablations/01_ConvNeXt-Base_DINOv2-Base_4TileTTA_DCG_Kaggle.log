@@ -1,0 +1,93 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+================================================================================
+[LEAK-FREE LESION SPLIT] Train: 7991 imgs | Val: 1025 imgs (747 lesions) | Test: 999 imgs (747 lesions)
+================================================================================
+
+[EXTRACTING 4-TILE TOKENS] MODEL_A (vit_base_patch14_reg4_dinov2.lvd142m) from: /kaggle/input/notebooks/muhammadmoiz300/crt-dcg/model_a_best.pt
+  -> TRAIN (7991 imgs, TTA=False): extracted in 618.4s
+  -> VAL   (1025 imgs, TTA=True): extracted in 316.9s
+  -> TEST  (999 imgs, TTA=True): extracted in 309.3s
+
+[EXTRACTING 4-TILE TOKENS] MODEL_B (convnext_base) from: /kaggle/input/datasets/afifa44/model-a/model_b_best.pt
+  -> TRAIN (7991 imgs, TTA=False): extracted in 540.3s
+  -> VAL   (1025 imgs, TTA=True): extracted in 277.2s
+  -> TEST  (999 imgs, TTA=True): extracted in 252.5s
+
+================================================================================
+[STEP 2: EVALUATING STANDALONE MODELS & TUNING BASE PRIOR ON VAL_DF ONLY]
+================================================================================
+  Leak-Free Validation-Tuned Static Blend Prior: 0.25 ViT + 0.75 ConvNeXt
+  1. Standalone Model A (DINOv2-Base 4-Tile TTA)   : 694/747 (92.90%) | Macro-F1: 0.8150
+  2. Standalone Model B (ConvNeXt-Base 4-Tile TTA) : 703/747 (94.11%) | Macro-F1: 0.8482
+  3. Leak-Free Static Ensemble (Val-Tuned w=0.25) : 708/747 (94.78%) | Macro-F1: 0.8609
+
+================================================================================
+[STEP 3: TRAINING CROSS-MODAL ASYMMETRIC CHANNEL & TILE GATING (CM-ACTG)]
+================================================================================
+  [EP 01/30] Loss: 0.0113 | Val Acc: 706/747 (94.51%) | Val F1: 0.8414 | Gate Z: 0.308 (Spread: 0.0756)
+  [EP 03/30] Loss: 0.0010 | Val Acc: 705/747 (94.38%) | Val F1: 0.8480 | Gate Z: 0.354 (Spread: 0.0995)
+  [EP 05/30] Loss: -0.0009 | Val Acc: 700/747 (93.71%) | Val F1: 0.8420 | Gate Z: 0.387 (Spread: 0.1146)
+  [EP 10/30] Loss: -0.0025 | Val Acc: 694/747 (92.90%) | Val F1: 0.8205 | Gate Z: 0.351 (Spread: 0.0983)
+  [EP 15/30] Loss: -0.0029 | Val Acc: 695/747 (93.04%) | Val F1: 0.8255 | Gate Z: 0.286 (Spread: 0.1248)
+  [EP 20/30] Loss: -0.0030 | Val Acc: 696/747 (93.17%) | Val F1: 0.8345 | Gate Z: 0.318 (Spread: 0.1472)
+  [EP 25/30] Loss: -0.0030 | Val Acc: 694/747 (92.90%) | Val F1: 0.8326 | Gate Z: 0.274 (Spread: 0.1534)
+  [EP 30/30] Loss: -0.0030 | Val Acc: 695/747 (93.04%) | Val F1: 0.8255 | Gate Z: 0.266 (Spread: 0.1533)
+
+[LOCKED VALIDATION PERFORMANCE] Val Accuracy: 707/747 (94.65%) | Val Macro-F1: 0.8577
+
+================================================================================
+[STEP 4: FINAL SINGLE-SHOT BENCHMARK ON 747 TEST LESIONS (ZERO LEAKAGE)]
+================================================================================
+                                       Architecture Correct / 747 Lesion Acc (%) Macro-F1 Melanoma Recall
+             1. Standalone DINOv2-Base (4-Tile MIL)     694 / 747         92.90%   0.8150          60.34%
+           2. Standalone ConvNeXt-Base (4-Tile MIL)     703 / 747         94.11%   0.8482          77.59%
+              3. Leak-Free Static Ensemble (w=0.25)     708 / 747         94.78%   0.8609          77.59%
+4. Proposed CM-ACTG (Dynamic Channel & Tile Gating)     705 / 747         94.38%   0.8489          70.69%
+
+[DETAILED CLASSIFICATION REPORT: PROPOSED CM-ACTG]
+              precision    recall  f1-score   support
+
+       akiec     0.9200    0.8846    0.9020        26
+         bcc     0.9000    0.9643    0.9310        28
+         bkl     0.9747    0.8750    0.9222        88
+          df     0.6000    0.5000    0.5455         6
+         mel     0.7593    0.7069    0.7321        58
+          nv     0.9634    0.9887    0.9759       533
+        vasc     1.0000    0.8750    0.9333         8
+
+    accuracy                         0.9438       747
+   macro avg     0.8739    0.8278    0.8489       747
+weighted avg     0.9425    0.9438    0.9425       747
+
+CONFUSION MATRIX (CM-ACTG):
+       akiec  bcc  bkl  df  mel   nv  vasc
+akiec     23    1    1   0    0    1     0
+bcc        0   27    0   0    0    1     0
+bkl        1    1   77   0    6    3     0
+df         1    1    0   3    1    0     0
+mel        0    0    1   1   41   15     0
+nv         0    0    0   0    6  527     0
+vasc       0    0    0   1    0    0     7
+
+================================================================================
+[INSTANCE-ADAPTIVITY & CHANNEL GATING AUDIT]
+================================================================================
+  One-Way ANOVA across Classes (Stream Gate Z) : F = 263.07, p < 0.001 (raw p = 0.00e+00)
+  Native Channel Gate Modulation Range (1792-D): Min = 0.6564 | Max = 1.3448
+  Mean Per-Lesion Channel Spread (Std)         : 0.1463
+================================================================================
+/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 45453 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 452466 bytes to __results__.html

@@ -1,0 +1,51 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Found .pt files: ['/kaggle/input/notebooks/muhammadmoiz3/simplerfusion/v41_alpha_fusion_best.pt']
+Using: /kaggle/input/notebooks/muhammadmoiz3/simplerfusion/v41_alpha_fusion_best.pt
+Loaded V41! Learned alpha = 0.4628
+
+[V41 IMAGE-LEVEL] Acc: 89.49% | Macro-P: 86.46% | Macro-R: 76.62% | Macro-F1: 78.86%
+              precision    recall  f1-score   support
+
+       akiec       0.76      0.78      0.77        36
+         bcc       0.73      0.93      0.82        43
+         bkl       0.94      0.82      0.88       141
+          df       1.00      0.33      0.50         9
+         mel       0.69      0.64      0.66       102
+          nv       0.93      0.96      0.95       658
+        vasc       1.00      0.90      0.95        10
+
+    accuracy                           0.89       999
+   macro avg       0.86      0.77      0.79       999
+weighted avg       0.90      0.89      0.89       999
+
+
+[V41 LESION-LEVEL] Acc: 91.97% | Macro-P: 87.76% | Macro-R: 79.83% | Macro-F1: 82.20%
+              precision    recall  f1-score   support
+
+       akiec       0.78      0.81      0.79        26
+         bcc       0.73      0.96      0.83        28
+         bkl       0.97      0.83      0.90        88
+          df       1.00      0.50      0.67         6
+         mel       0.71      0.64      0.67        58
+          nv       0.95      0.97      0.96       533
+        vasc       1.00      0.88      0.93         8
+
+    accuracy                           0.92       747
+   macro avg       0.88      0.80      0.82       747
+weighted avg       0.92      0.92      0.92       747
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 9852 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 310947 bytes to __results__.html

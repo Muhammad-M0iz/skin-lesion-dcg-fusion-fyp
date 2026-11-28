@@ -1,0 +1,18 @@
+Model: convnext_femto (img_size=256, 1x single-crop)
+Best Epoch: 41
+Images: 999 | Image Accuracy: 0.8729 | Image Macro-F1: 0.7680
+Lesions: 747 | Lesion Accuracy: 0.9023 | Lesion Macro-F1: 0.8060
+
+              precision    recall  f1-score   support
+
+       akiec       0.63      0.73      0.68        26
+         bcc       0.71      0.96      0.82        28
+         bkl       0.91      0.77      0.83        88
+          df       1.00      0.67      0.80         6
+         mel       0.71      0.55      0.62        58
+          nv       0.94      0.97      0.96       533
+        vasc       1.00      0.88      0.93         8
+
+    accuracy                           0.90       747
+   macro avg       0.84      0.79      0.81       747
+weighted avg       0.90      0.90      0.90       747

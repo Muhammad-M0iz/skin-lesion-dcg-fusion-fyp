@@ -1,0 +1,94 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Locating RAW HAM10000 dataset...
+
+============================================================
+  TRAINING V54: VIT-ONLY CONTROL BASELINE
+============================================================
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [EP 01/60] Val Acc: 0.0420 | Val F1: 0.0285 | 158s
+  [EP 02/60] Val Acc: 0.0751 | Val F1: 0.0533 | 158s
+  [EP 03/60] Val Acc: 0.1551 | Val F1: 0.0954 | 158s
+  [EP 04/60] Val Acc: 0.3044 | Val F1: 0.1831 | 159s
+  [EP 05/60] Val Acc: 0.4771 | Val F1: 0.2978 | 159s
+  [EP 06/60] Val Acc: 0.5805 | Val F1: 0.3872 | 159s
+  [EP 07/60] Val Acc: 0.6527 | Val F1: 0.4389 | 159s
+  [EP 08/60] Val Acc: 0.6927 | Val F1: 0.4856 | 158s
+  [EP 09/60] Val Acc: 0.7229 | Val F1: 0.5114 | 158s
+  [EP 10/60] Val Acc: 0.7424 | Val F1: 0.5505 | 158s
+  [EP 11/60] Val Acc: 0.7620 | Val F1: 0.5907 | 158s
+  [EP 12/60] Val Acc: 0.7717 | Val F1: 0.6169 | 159s
+  [EP 13/60] Val Acc: 0.7766 | Val F1: 0.6331 | 158s
+  [EP 14/60] Val Acc: 0.7893 | Val F1: 0.6495 | 158s
+  [EP 15/60] Val Acc: 0.8000 | Val F1: 0.6650 | 158s
+  [EP 16/60] Val Acc: 0.8039 | Val F1: 0.6719 | 158s
+  [EP 17/60] Val Acc: 0.8127 | Val F1: 0.6902 | 158s
+  [EP 18/60] Val Acc: 0.8185 | Val F1: 0.7035 | 158s
+  [EP 19/60] Val Acc: 0.8195 | Val F1: 0.7023 | 159s
+  [EP 20/60] Val Acc: 0.8273 | Val F1: 0.7098 | 160s
+  [EP 21/60] Val Acc: 0.8263 | Val F1: 0.7058 | 160s
+  [EP 22/60] Val Acc: 0.8302 | Val F1: 0.7107 | 160s
+  [EP 23/60] Val Acc: 0.8371 | Val F1: 0.7115 | 160s
+  [EP 24/60] Val Acc: 0.8371 | Val F1: 0.7106 | 164s
+  [EP 25/60] Val Acc: 0.8429 | Val F1: 0.7172 | 164s
+  [EP 26/60] Val Acc: 0.8449 | Val F1: 0.7180 | 164s
+  [EP 27/60] Val Acc: 0.8488 | Val F1: 0.7258 | 164s
+  [EP 28/60] Val Acc: 0.8537 | Val F1: 0.7332 | 165s
+  [EP 29/60] Val Acc: 0.8556 | Val F1: 0.7354 | 166s
+  [EP 30/60] Val Acc: 0.8605 | Val F1: 0.7403 | 164s
+  [EP 31/60] Val Acc: 0.8634 | Val F1: 0.7440 | 162s
+  [EP 32/60] Val Acc: 0.8634 | Val F1: 0.7444 | 162s
+  [EP 33/60] Val Acc: 0.8615 | Val F1: 0.7420 | 165s
+  [EP 34/60] Val Acc: 0.8624 | Val F1: 0.7468 | 165s
+  [EP 35/60] Val Acc: 0.8624 | Val F1: 0.7479 | 165s
+  [EP 36/60] Val Acc: 0.8624 | Val F1: 0.7487 | 164s
+  [EP 37/60] Val Acc: 0.8624 | Val F1: 0.7488 | 165s
+  [EP 38/60] Val Acc: 0.8634 | Val F1: 0.7502 | 164s
+  [EP 39/60] Val Acc: 0.8644 | Val F1: 0.7409 | 163s
+  [EP 40/60] Val Acc: 0.8624 | Val F1: 0.7390 | 162s
+  [EP 41/60] Val Acc: 0.8615 | Val F1: 0.7361 | 161s
+  [EP 42/60] Val Acc: 0.8615 | Val F1: 0.7373 | 163s
+  [EP 43/60] Val Acc: 0.8654 | Val F1: 0.7432 | 166s
+  [EP 44/60] Val Acc: 0.8644 | Val F1: 0.7425 | 165s
+  [EP 45/60] Val Acc: 0.8634 | Val F1: 0.7413 | 167s
+  EarlyStop triggered!
+
+============================================================
+  PHASE 3: INFERENCE
+============================================================
+
+--------------------------------------------------
+ EVALUATING: Standard Test Distribution
+--------------------------------------------------
+Saved predictions to: /kaggle/working/v54_vit_preds_standard.csv
+Lesion-Level Accuracy: 0.9063
+              precision    recall  f1-score   support
+
+       akiec       0.65      0.85      0.73        26
+         bcc       0.74      0.93      0.83        28
+         bkl       0.91      0.73      0.81        88
+          df       0.75      0.50      0.60         6
+         mel       0.68      0.69      0.68        58
+          nv       0.96      0.97      0.96       533
+        vasc       1.00      0.88      0.93         8
+
+    accuracy                           0.91       747
+   macro avg       0.81      0.79      0.79       747
+weighted avg       0.91      0.91      0.91       747
+
+/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 29683 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 344323 bytes to __results__.html

@@ -1,0 +1,51 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Found .pt files: ['/kaggle/input/datasets/afifa44/dcn-highres/v44_dcg_best.pt']
+Using: /kaggle/input/datasets/afifa44/dcn-highres/v44_dcg_best.pt
+Loaded V44 Baseline DCG!
+
+[V44 IMAGE-LEVEL] Acc: 90.59% | Macro-P: 86.98% | Macro-R: 77.96% | Macro-F1: 79.85%
+              precision    recall  f1-score   support
+
+       akiec       0.83      0.83      0.83        36
+         bcc       0.74      0.93      0.82        43
+         bkl       0.94      0.82      0.88       141
+          df       1.00      0.33      0.50         9
+         mel       0.74      0.67      0.70       102
+          nv       0.94      0.97      0.96       658
+        vasc       0.90      0.90      0.90        10
+
+    accuracy                           0.91       999
+   macro avg       0.87      0.78      0.80       999
+weighted avg       0.91      0.91      0.90       999
+
+
+[V44 LESION-LEVEL] Acc: 92.90% | Macro-P: 87.74% | Macro-R: 81.45% | Macro-F1: 83.04%
+              precision    recall  f1-score   support
+
+       akiec       0.85      0.88      0.87        26
+         bcc       0.73      0.96      0.83        28
+         bkl       0.97      0.81      0.88        88
+          df       1.00      0.50      0.67         6
+         mel       0.75      0.69      0.72        58
+          nv       0.96      0.98      0.97       533
+        vasc       0.88      0.88      0.88         8
+
+    accuracy                           0.93       747
+   macro avg       0.88      0.81      0.83       747
+weighted avg       0.93      0.93      0.93       747
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 9926 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 311496 bytes to __results__.html

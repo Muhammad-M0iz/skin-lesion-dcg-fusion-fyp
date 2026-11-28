@@ -1,0 +1,332 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+  attempt (strip=False) failed for afifa44/dcn-highres/versions/4: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [4] requested, found no versions attached, for Dataset [afifa
+  attempt (strip=False, full) failed for afifa44/dcn-highres/versions/4: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [4] requested, found no versions attached, for Dataset [afifa
+Downloading to /root/.cache/kagglehub/datasets/afifa44/dcn-highres/versions/4/v47_dinov2_reg4_dcg_best.pt...
+  0%|          | 0.00/276M [00:00<?, ?B/s]
+  0%|          | 0.00/276M [00:00<?, ?B/s]  2%|▏         | 5.00M/276M [00:00<00:05, 50.9MB/s]
+  2%|▏         | 5.00M/276M [00:00<00:05, 50.9MB/s]  6%|▌         | 16.0M/276M [00:00<00:03, 85.1MB/s]
+  6%|▌         | 16.0M/276M [00:00<00:03, 85.1MB/s] 10%|█         | 28.0M/276M [00:00<00:02, 98.8MB/s]
+ 10%|█         | 28.0M/276M [00:00<00:02, 98.8MB/s] 15%|█▍        | 40.0M/276M [00:00<00:02, 105MB/s] 
+ 15%|█▍        | 40.0M/276M [00:00<00:02, 105MB/s]  18%|█▊        | 50.0M/276M [00:00<00:02, 102MB/s]
+ 18%|█▊        | 50.0M/276M [00:00<00:02, 102MB/s] 22%|██▏       | 60.0M/276M [00:00<00:02, 102MB/s]
+ 22%|██▏       | 60.0M/276M [00:00<00:02, 102MB/s] 26%|██▌       | 71.0M/276M [00:00<00:02, 105MB/s]
+ 26%|██▌       | 71.0M/276M [00:00<00:02, 105MB/s] 30%|███       | 83.0M/276M [00:00<00:01, 108MB/s]
+ 30%|███       | 83.0M/276M [00:00<00:01, 108MB/s] 34%|███▍      | 95.0M/276M [00:00<00:01, 110MB/s]
+ 34%|███▍      | 95.0M/276M [00:00<00:01, 110MB/s] 39%|███▉      | 107M/276M [00:01<00:01, 111MB/s] 
+ 39%|███▉      | 107M/276M [00:01<00:01, 111MB/s]  43%|████▎     | 119M/276M [00:01<00:01, 112MB/s]
+ 43%|████▎     | 119M/276M [00:01<00:01, 112MB/s] 47%|████▋     | 130M/276M [00:01<00:01, 97.9MB/s]
+ 47%|████▋     | 130M/276M [00:01<00:01, 97.9MB/s] 51%|█████     | 140M/276M [00:01<00:01, 99.3MB/s]
+ 51%|█████     | 140M/276M [00:01<00:01, 99.3MB/s] 55%|█████▌    | 152M/276M [00:01<00:01, 103MB/s] 
+ 55%|█████▌    | 152M/276M [00:01<00:01, 103MB/s]  60%|█████▉    | 164M/276M [00:01<00:01, 105MB/s]
+ 60%|█████▉    | 164M/276M [00:01<00:01, 105MB/s] 64%|██████▍   | 176M/276M [00:01<00:00, 107MB/s]
+ 64%|██████▍   | 176M/276M [00:01<00:00, 107MB/s] 68%|██████▊   | 188M/276M [00:01<00:00, 109MB/s]
+ 68%|██████▊   | 188M/276M [00:01<00:00, 109MB/s] 73%|███████▎  | 200M/276M [00:02<00:00, 110MB/s]
+ 73%|███████▎  | 200M/276M [00:02<00:00, 110MB/s] 77%|███████▋  | 211M/276M [00:02<00:00, 110MB/s]
+ 77%|███████▋  | 211M/276M [00:02<00:00, 110MB/s] 81%|████████  | 223M/276M [00:02<00:00, 112MB/s]
+ 81%|████████  | 223M/276M [00:02<00:00, 112MB/s] 85%|████████▍ | 234M/276M [00:02<00:00, 103MB/s]
+ 85%|████████▍ | 234M/276M [00:02<00:00, 103MB/s] 89%|████████▉ | 246M/276M [00:02<00:00, 107MB/s]
+ 89%|████████▉ | 246M/276M [00:02<00:00, 107MB/s] 94%|█████████▎| 258M/276M [00:02<00:00, 109MB/s]
+ 94%|█████████▎| 258M/276M [00:02<00:00, 109MB/s] 98%|█████████▊| 270M/276M [00:02<00:00, 110MB/s]
+ 98%|█████████▊| 270M/276M [00:02<00:00, 110MB/s]100%|██████████| 276M/276M [00:02<00:00, 106MB/s]
+OK   afifa44/dcn-highres/versions/4                          -> v47_dinov2_reg4_dcg_best.pt
+100%|██████████| 276M/276M [00:02<00:00, 106MB/s]
+
+
+  attempt (strip=False) failed for muhammadmoiz300/standalone-convnext-best-pt/versions/1: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [1] requested, found no versions attached, for Dataset [muham
+  attempt (strip=False, full) failed for muhammadmoiz300/standalone-convnext-best-pt/versions/1: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [1] requested, found no versions attached, for Dataset [muham
+Downloading to /root/.cache/kagglehub/datasets/muhammadmoiz300/standalone-convnext-best-pt/versions/1/standalone_convnext_best.pt...
+  0%|          | 0.00/189M [00:00<?, ?B/s]
+  0%|          | 0.00/189M [00:00<?, ?B/s]  1%|          | 2.00M/189M [00:00<00:09, 20.5MB/s]
+  1%|          | 2.00M/189M [00:00<00:09, 20.5MB/s]  7%|▋         | 13.0M/189M [00:00<00:02, 71.4MB/s]
+  7%|▋         | 13.0M/189M [00:00<00:02, 71.4MB/s] 11%|█         | 21.0M/189M [00:00<00:02, 74.7MB/s]
+ 11%|█         | 21.0M/189M [00:00<00:02, 74.7MB/s] 16%|█▌        | 30.0M/189M [00:00<00:02, 81.6MB/s]
+ 16%|█▌        | 30.0M/189M [00:00<00:02, 81.6MB/s] 22%|██▏       | 41.0M/189M [00:00<00:01, 92.0MB/s]
+ 22%|██▏       | 41.0M/189M [00:00<00:01, 92.0MB/s] 27%|██▋       | 51.0M/189M [00:00<00:01, 95.2MB/s]
+ 27%|██▋       | 51.0M/189M [00:00<00:01, 95.2MB/s] 32%|███▏      | 61.0M/189M [00:00<00:01, 88.3MB/s]
+ 32%|███▏      | 61.0M/189M [00:00<00:01, 88.3MB/s] 37%|███▋      | 70.0M/189M [00:00<00:01, 88.7MB/s]
+ 37%|███▋      | 70.0M/189M [00:00<00:01, 88.7MB/s] 43%|████▎     | 82.0M/189M [00:00<00:01, 98.0MB/s]
+ 43%|████▎     | 82.0M/189M [00:00<00:01, 98.0MB/s] 50%|████▉     | 94.0M/189M [00:01<00:00, 105MB/s] 
+ 50%|████▉     | 94.0M/189M [00:01<00:00, 105MB/s]  56%|█████▌    | 105M/189M [00:01<00:00, 100MB/s] 
+ 56%|█████▌    | 105M/189M [00:01<00:00, 100MB/s]  61%|██████▏   | 116M/189M [00:01<00:00, 104MB/s]
+ 61%|██████▏   | 116M/189M [00:01<00:00, 104MB/s] 67%|██████▋   | 127M/189M [00:01<00:00, 95.1MB/s]
+ 67%|██████▋   | 127M/189M [00:01<00:00, 95.1MB/s] 73%|███████▎  | 137M/189M [00:01<00:00, 97.4MB/s]
+ 73%|███████▎  | 137M/189M [00:01<00:00, 97.4MB/s] 78%|███████▊  | 148M/189M [00:01<00:00, 101MB/s] 
+ 78%|███████▊  | 148M/189M [00:01<00:00, 101MB/s]  85%|████████▍ | 160M/189M [00:01<00:00, 94.5MB/s]
+ 85%|████████▍ | 160M/189M [00:01<00:00, 94.5MB/s] 91%|█████████ | 171M/189M [00:01<00:00, 97.0MB/s]
+ 91%|█████████ | 171M/189M [00:01<00:00, 97.0MB/s] 96%|█████████▌| 181M/189M [00:02<00:00, 89.9MB/s]
+ 96%|█████████▌| 181M/189M [00:02<00:00, 89.9MB/s]100%|██████████| 189M/189M [00:02<00:00, 92.9MB/s]
+OK   muhammadmoiz300/standalone-convnext-best-pt/versions/1  -> standalone_convnext_best.pt
+  attempt (strip=False) failed for muhammadmoiz300/standalone-convnext-best-pt/versions/2: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [2] requested, found no versions attached, for Dataset [muham
+100%|██████████| 189M/189M [00:02<00:00, 92.9MB/s]
+
+
+  attempt (strip=False, full) failed for muhammadmoiz300/standalone-convnext-best-pt/versions/2: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [2] requested, found no versions attached, for Dataset [muham
+Downloading to /root/.cache/kagglehub/datasets/muhammadmoiz300/standalone-convnext-best-pt/versions/2/standalone_dinov2_best.pt...
+  0%|          | 0.00/83.7M [00:00<?, ?B/s]
+  0%|          | 0.00/83.7M [00:00<?, ?B/s]  5%|▍         | 4.00M/83.7M [00:00<00:02, 41.1MB/s]
+  5%|▍         | 4.00M/83.7M [00:00<00:02, 41.1MB/s] 17%|█▋        | 14.0M/83.7M [00:00<00:00, 76.1MB/s]
+ 17%|█▋        | 14.0M/83.7M [00:00<00:00, 76.1MB/s] 26%|██▋       | 22.0M/83.7M [00:00<00:01, 62.4MB/s]
+ 26%|██▋       | 22.0M/83.7M [00:00<00:01, 62.4MB/s] 37%|███▋      | 31.0M/83.7M [00:00<00:00, 72.6MB/s]
+ 37%|███▋      | 31.0M/83.7M [00:00<00:00, 72.6MB/s] 50%|█████     | 42.0M/83.7M [00:00<00:00, 85.7MB/s]
+ 50%|█████     | 42.0M/83.7M [00:00<00:00, 85.7MB/s] 61%|██████    | 51.0M/83.7M [00:00<00:00, 88.2MB/s]
+ 61%|██████    | 51.0M/83.7M [00:00<00:00, 88.2MB/s] 74%|███████▍  | 62.0M/83.7M [00:00<00:00, 94.4MB/s]
+ 74%|███████▍  | 62.0M/83.7M [00:00<00:00, 94.4MB/s] 87%|████████▋ | 73.0M/83.7M [00:00<00:00, 85.7MB/s]
+ 87%|████████▋ | 73.0M/83.7M [00:00<00:00, 85.7MB/s]100%|██████████| 83.7M/83.7M [00:01<00:00, 85.5MB/s]
+OK   muhammadmoiz300/standalone-convnext-best-pt/versions/2  -> standalone_dinov2_best.pt
+100%|██████████| 83.7M/83.7M [00:01<00:00, 85.5MB/s]
+
+
+  attempt (strip=False) failed for muhammadmoiz300/standalone-convnext-best-pt/versions/3: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [3] requested, found no versions attached, for Dataset [muham
+  attempt (strip=False, full) failed for muhammadmoiz300/standalone-convnext-best-pt/versions/3: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [3] requested, found no versions attached, for Dataset [muham
+Downloading to /root/.cache/kagglehub/datasets/muhammadmoiz300/standalone-convnext-best-pt/versions/3/v47_dcg_crossentropy_ablation_best.pt...
+  0%|          | 0.00/276M [00:00<?, ?B/s]
+  0%|          | 0.00/276M [00:00<?, ?B/s]  0%|          | 1.00M/276M [00:00<00:58, 4.92MB/s]
+  0%|          | 1.00M/276M [00:00<00:58, 4.92MB/s]  2%|▏         | 6.00M/276M [00:00<00:11, 23.7MB/s]
+  2%|▏         | 6.00M/276M [00:00<00:11, 23.7MB/s]  6%|▌         | 17.0M/276M [00:00<00:04, 55.9MB/s]
+  6%|▌         | 17.0M/276M [00:00<00:04, 55.9MB/s] 10%|▉         | 27.0M/276M [00:00<00:03, 70.6MB/s]
+ 10%|▉         | 27.0M/276M [00:00<00:03, 70.6MB/s] 14%|█▍        | 38.0M/276M [00:00<00:03, 82.8MB/s]
+ 14%|█▍        | 38.0M/276M [00:00<00:03, 82.8MB/s] 18%|█▊        | 49.0M/276M [00:00<00:02, 89.6MB/s]
+ 18%|█▊        | 49.0M/276M [00:00<00:02, 89.6MB/s] 22%|██▏       | 60.0M/276M [00:00<00:02, 94.5MB/s]
+ 22%|██▏       | 60.0M/276M [00:00<00:02, 94.5MB/s] 26%|██▌       | 71.0M/276M [00:00<00:02, 98.2MB/s]
+ 26%|██▌       | 71.0M/276M [00:00<00:02, 98.2MB/s] 30%|██▉       | 82.0M/276M [00:01<00:02, 101MB/s] 
+ 30%|██▉       | 82.0M/276M [00:01<00:02, 101MB/s]  34%|███▍      | 93.0M/276M [00:01<00:01, 103MB/s]
+ 34%|███▍      | 93.0M/276M [00:01<00:01, 103MB/s] 37%|███▋      | 103M/276M [00:01<00:01, 96.6MB/s]
+ 37%|███▋      | 103M/276M [00:01<00:01, 96.6MB/s] 41%|████      | 113M/276M [00:01<00:01, 98.2MB/s]
+ 41%|████      | 113M/276M [00:01<00:01, 98.2MB/s] 45%|████▌     | 124M/276M [00:01<00:01, 101MB/s] 
+ 45%|████▌     | 124M/276M [00:01<00:01, 101MB/s]  49%|████▉     | 135M/276M [00:01<00:01, 101MB/s]
+ 49%|████▉     | 135M/276M [00:01<00:01, 101MB/s] 53%|█████▎    | 146M/276M [00:01<00:01, 103MB/s]
+ 53%|█████▎    | 146M/276M [00:01<00:01, 103MB/s] 57%|█████▋    | 157M/276M [00:01<00:01, 103MB/s]
+ 57%|█████▋    | 157M/276M [00:01<00:01, 103MB/s] 61%|██████    | 168M/276M [00:01<00:01, 105MB/s]
+ 61%|██████    | 168M/276M [00:01<00:01, 105MB/s] 65%|██████▍   | 179M/276M [00:02<00:00, 105MB/s]
+ 65%|██████▍   | 179M/276M [00:02<00:00, 105MB/s] 69%|██████▉   | 190M/276M [00:02<00:00, 106MB/s]
+ 69%|██████▉   | 190M/276M [00:02<00:00, 106MB/s] 73%|███████▎  | 201M/276M [00:02<00:00, 106MB/s]
+ 73%|███████▎  | 201M/276M [00:02<00:00, 106MB/s] 77%|███████▋  | 212M/276M [00:02<00:00, 105MB/s]
+ 77%|███████▋  | 212M/276M [00:02<00:00, 105MB/s] 81%|████████  | 223M/276M [00:02<00:00, 105MB/s]
+ 81%|████████  | 223M/276M [00:02<00:00, 105MB/s] 85%|████████▍ | 234M/276M [00:02<00:00, 106MB/s]
+ 85%|████████▍ | 234M/276M [00:02<00:00, 106MB/s] 89%|████████▉ | 245M/276M [00:02<00:00, 106MB/s]
+ 89%|████████▉ | 245M/276M [00:02<00:00, 106MB/s] 93%|█████████▎| 256M/276M [00:02<00:00, 107MB/s]
+ 93%|█████████▎| 256M/276M [00:02<00:00, 107MB/s] 97%|█████████▋| 267M/276M [00:02<00:00, 107MB/s]
+ 97%|█████████▋| 267M/276M [00:02<00:00, 107MB/s]100%|██████████| 276M/276M [00:03<00:00, 95.5MB/s]
+OK   muhammadmoiz300/standalone-convnext-best-pt/versions/3  -> v47_dcg_crossentropy_ablation_best.pt
+100%|██████████| 276M/276M [00:03<00:00, 95.5MB/s]
+
+
+  attempt (strip=False) failed for muhammadmoiz3/ablation-concat-best-pt/versions/1: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [1] requested, found version [2] attached, for Dataset [muham
+  attempt (strip=False, full) failed for muhammadmoiz3/ablation-concat-best-pt/versions/1: POST failed with: {"errors":["New Datasets cannot be attached in non-interactive sessions. Version [1] requested, found version [2] attached, for Dataset [muham
+Downloading to /root/.cache/kagglehub/datasets/muhammadmoiz3/ablation-concat-best-pt/versions/1/ablation_concat_best.pt...
+  0%|          | 0.00/275M [00:00<?, ?B/s]
+  0%|          | 0.00/275M [00:00<?, ?B/s]  1%|          | 2.00M/275M [00:00<00:15, 19.0MB/s]
+  1%|          | 2.00M/275M [00:00<00:15, 19.0MB/s]  4%|▎         | 10.0M/275M [00:00<00:05, 54.5MB/s]
+  4%|▎         | 10.0M/275M [00:00<00:05, 54.5MB/s]  8%|▊         | 22.0M/275M [00:00<00:03, 82.8MB/s]
+  8%|▊         | 22.0M/275M [00:00<00:03, 82.8MB/s] 12%|█▏        | 34.0M/275M [00:00<00:02, 95.4MB/s]
+ 12%|█▏        | 34.0M/275M [00:00<00:02, 95.4MB/s] 17%|█▋        | 46.0M/275M [00:00<00:02, 101MB/s] 
+ 17%|█▋        | 46.0M/275M [00:00<00:02, 101MB/s]  21%|██        | 58.0M/275M [00:00<00:02, 106MB/s]
+ 21%|██        | 58.0M/275M [00:00<00:02, 106MB/s] 25%|██▌       | 69.0M/275M [00:00<00:02, 107MB/s]
+ 25%|██▌       | 69.0M/275M [00:00<00:02, 107MB/s] 29%|██▉       | 80.0M/275M [00:00<00:01, 109MB/s]
+ 29%|██▉       | 80.0M/275M [00:00<00:01, 109MB/s] 33%|███▎      | 91.0M/275M [00:00<00:01, 108MB/s]
+ 33%|███▎      | 91.0M/275M [00:00<00:01, 108MB/s] 37%|███▋      | 102M/275M [00:01<00:01, 110MB/s] 
+ 37%|███▋      | 102M/275M [00:01<00:01, 110MB/s]  41%|████▏     | 114M/275M [00:01<00:01, 110MB/s]
+ 41%|████▏     | 114M/275M [00:01<00:01, 110MB/s] 46%|████▌     | 126M/275M [00:01<00:01, 112MB/s]
+ 46%|████▌     | 126M/275M [00:01<00:01, 112MB/s] 50%|████▉     | 137M/275M [00:01<00:01, 108MB/s]
+ 50%|████▉     | 137M/275M [00:01<00:01, 108MB/s] 54%|█████▍    | 148M/275M [00:01<00:01, 107MB/s]
+ 54%|█████▍    | 148M/275M [00:01<00:01, 107MB/s] 58%|█████▊    | 159M/275M [00:01<00:01, 106MB/s]
+ 58%|█████▊    | 159M/275M [00:01<00:01, 106MB/s] 62%|██████▏   | 170M/275M [00:01<00:01, 104MB/s]
+ 62%|██████▏   | 170M/275M [00:01<00:01, 104MB/s] 66%|██████▌   | 181M/275M [00:01<00:00, 106MB/s]
+ 66%|██████▌   | 181M/275M [00:01<00:00, 106MB/s] 70%|██████▉   | 192M/275M [00:01<00:00, 107MB/s]
+ 70%|██████▉   | 192M/275M [00:01<00:00, 107MB/s] 74%|███████▍  | 203M/275M [00:02<00:00, 108MB/s]
+ 74%|███████▍  | 203M/275M [00:02<00:00, 108MB/s] 78%|███████▊  | 214M/275M [00:02<00:00, 107MB/s]
+ 78%|███████▊  | 214M/275M [00:02<00:00, 107MB/s] 82%|████████▏ | 225M/275M [00:02<00:00, 108MB/s]
+ 82%|████████▏ | 225M/275M [00:02<00:00, 108MB/s] 86%|████████▌ | 236M/275M [00:02<00:00, 110MB/s]
+ 86%|████████▌ | 236M/275M [00:02<00:00, 110MB/s] 90%|████████▉ | 247M/275M [00:02<00:00, 111MB/s]
+ 90%|████████▉ | 247M/275M [00:02<00:00, 111MB/s] 94%|█████████▍| 258M/275M [00:02<00:00, 110MB/s]
+ 94%|█████████▍| 258M/275M [00:02<00:00, 110MB/s] 98%|█████████▊| 269M/275M [00:02<00:00, 110MB/s]
+ 98%|█████████▊| 269M/275M [00:02<00:00, 110MB/s]100%|██████████| 275M/275M [00:02<00:00, 105MB/s]
+OK   muhammadmoiz3/ablation-concat-best-pt/versions/1        -> ablation_concat_best.pt
+100%|██████████| 275M/275M [00:02<00:00, 105MB/s]
+
+
+OK   muhammadmoiz3/ablation-concat-best-pt/versions/2        -> ablation_scalar_alpha_best.pt
+internal test cohort: 999 images, 747 lesions
+
+==========================================================================================
+DATASET ham_internal  (999 images, unit = lesion)
+==========================================================================================
+[V47 proposed (DCG, focal)] loading v47_dinov2_reg4_dcg_best.pt
+    250/999 images (162s)
+    500/999 images (318s)
+    750/999 images (475s)
+    999/999 images (631s)
+[ConvNeXt-Small only] loading standalone_convnext_best.pt
+    250/999 images (97s)
+    500/999 images (193s)
+    750/999 images (289s)
+    999/999 images (385s)
+[DINOv2-reg4 only] loading standalone_dinov2_best.pt
+    250/999 images (62s)
+    500/999 images (123s)
+    750/999 images (184s)
+    999/999 images (245s)
+[Concatenation] loading ablation_concat_best.pt
+    250/999 images (158s)
+    500/999 images (314s)
+    750/999 images (471s)
+    999/999 images (627s)
+[Single learnable weight] loading ablation_scalar_alpha_best.pt
+  learned alpha (weight of the Transformer branch) = 0.4819
+    250/999 images (157s)
+    500/999 images (314s)
+    750/999 images (470s)
+    999/999 images (626s)
+[Channel gate, cross-entropy] loading v47_dcg_crossentropy_ablation_best.pt
+    250/999 images (158s)
+    500/999 images (315s)
+    750/999 images (471s)
+    999/999 images (627s)
+
+==========================================================================================
+COMPARISON TABLE (ham_internal)  [dF1 and dAcc = reference minus model, 95% paired bootstrap]
+==========================================================================================
+                      Model  Accuracy % Correct  Macro-F1  Balanced acc %  Melanoma recall % Mel hits  Ref-wrong/other-right  Ref-right/other-wrong  McNemar exact p        dF1 (ref - model)        dAcc points
+  V47 proposed (DCG, focal)     93.8420 701/747    0.8659         83.8956            67.2414    39/58                    NaN                    NaN              NaN                      NaN                NaN
+        ConvNeXt-Small only     92.3695 690/747    0.8307         79.9441            67.2414    39/58                 7.0000                18.0000           0.0433  0.0358 [0.0086, 0.0720]  1.44 [0.13, 2.81]
+           DINOv2-reg4 only     92.3695 690/747    0.8470         82.5693            67.2414    39/58                11.0000                22.0000           0.0801 0.0185 [-0.0461, 0.0670] 1.42 [-0.13, 3.08]
+              Concatenation     92.7711 693/747    0.8397         80.8182            67.2414    39/58                 7.0000                15.0000           0.1338  0.0261 [0.0017, 0.0593] 1.05 [-0.13, 2.28]
+    Single learnable weight     91.2985 682/747    0.8147         78.4934            67.2414    39/58                 6.0000                25.0000           0.0009  0.0542 [0.0192, 0.1012]  2.55 [1.20, 3.89]
+Channel gate, cross-entropy     91.0308 680/747    0.8379         83.5454            72.4138    42/58                 8.0000                29.0000           0.0008  0.0280 [0.0069, 0.0479]  2.80 [1.20, 4.42]
+
+==========================================================================================
+UNCERTAINTY: focal loss vs cross-entropy (same code for both; image and lesion level)
+==========================================================================================
+Model                                            V47 proposed (DCG, focal)  Channel gate, cross-entropy
+img acc %                                                          90.8909                      87.1872
+img ECE                                                             0.2381                       0.0526
+img mean conf                                                       0.6708                       0.8496
+lesion acc %                                                       93.8420                      91.0308
+img AUROC Mutual information                                        0.8257                       0.8535
+img AUROC Aleatoric (expected entropy)                              0.7040                       0.8723
+img AUROC Predictive entropy                                        0.7163                       0.8701
+img AUROC One minus max probability                                 0.7551                       0.8745
+img AUROC Variance across views                                     0.8248                       0.8571
+lesion AUROC Mutual information                                     0.8048                       0.8666
+lesion AUROC Aleatoric (expected entropy)                           0.6677                       0.8776
+lesion AUROC Predictive entropy                                     0.6806                       0.8759
+lesion AUROC One minus max probability                              0.7392                       0.8762
+lesion AUROC Variance across views                                  0.8007                       0.8658
+missed-melanoma AUROC Mutual information                            0.6869                       0.6860
+missed-melanoma AUROC One minus max probability                     0.6262                       0.7679
+(check: the proposed model should give lesion AUROC about 0.801 for MI and 0.721 for 1 - max p, as in the paper)
+
+--- V47 proposed (DCG, focal): per-class report
+              precision    recall  f1-score   support
+
+       akiec     0.8889    0.9231    0.9057        26
+         bcc     0.8387    0.9286    0.8814        28
+         bkl     0.9744    0.8636    0.9157        88
+          df     1.0000    0.5000    0.6667         6
+         mel     0.7800    0.6724    0.7222        58
+          nv     0.9545    0.9850    0.9695       533
+        vasc     1.0000    1.0000    1.0000         8
+
+    accuracy                         0.9384       747
+   macro avg     0.9195    0.8390    0.8659       747
+weighted avg     0.9376    0.9384    0.9363       747
+
+
+--- ConvNeXt-Small only: per-class report
+              precision    recall  f1-score   support
+
+       akiec     0.8077    0.8077    0.8077        26
+         bcc     0.7941    0.9643    0.8710        28
+         bkl     0.9722    0.7955    0.8750        88
+          df     1.0000    0.5000    0.6667         6
+         mel     0.7222    0.6724    0.6964        58
+          nv     0.9492    0.9812    0.9649       533
+        vasc     1.0000    0.8750    0.9333         8
+
+    accuracy                         0.9237       747
+   macro avg     0.8922    0.7994    0.8307       747
+weighted avg     0.9245    0.9237    0.9218       747
+
+
+--- DINOv2-reg4 only: per-class report
+              precision    recall  f1-score   support
+
+       akiec     0.8077    0.8077    0.8077        26
+         bcc     0.7500    0.9643    0.8438        28
+         bkl     0.9730    0.8182    0.8889        88
+          df     1.0000    0.6667    0.8000         6
+         mel     0.7091    0.6724    0.6903        58
+          nv     0.9541    0.9756    0.9647       533
+        vasc     1.0000    0.8750    0.9333         8
+
+    accuracy                         0.9237       747
+   macro avg     0.8848    0.8257    0.8470       747
+weighted avg     0.9254    0.9237    0.9228       747
+
+
+--- Concatenation: per-class report
+              precision    recall  f1-score   support
+
+       akiec     0.8462    0.8462    0.8462        26
+         bcc     0.8182    0.9643    0.8852        28
+         bkl     0.9600    0.8182    0.8834        88
+          df     1.0000    0.5000    0.6667         6
+         mel     0.7222    0.6724    0.6964        58
+          nv     0.9526    0.9812    0.9667       533
+        vasc     1.0000    0.8750    0.9333         8
+
+    accuracy                         0.9277       747
+   macro avg     0.8999    0.8082    0.8397       747
+weighted avg     0.9278    0.9277    0.9259       747
+
+
+--- Single learnable weight: per-class report
+              precision    recall  f1-score   support
+
+       akiec     0.8148    0.8462    0.8302        26
+         bcc     0.7941    0.9643    0.8710        28
+         bkl     0.9589    0.7955    0.8696        88
+          df     1.0000    0.5000    0.6667         6
+         mel     0.6290    0.6724    0.6500        58
+          nv     0.9502    0.9662    0.9581       533
+        vasc     1.0000    0.7500    0.8571         8
+
+    accuracy                         0.9130       747
+   macro avg     0.8782    0.7849    0.8147       747
+weighted avg     0.9166    0.9130    0.9126       747
+
+
+--- Channel gate, cross-entropy: per-class report
+              precision    recall  f1-score   support
+
+       akiec     0.8214    0.8846    0.8519        26
+         bcc     0.7941    0.9643    0.8710        28
+         bkl     0.9481    0.8295    0.8848        88
+          df     1.0000    0.5000    0.6667         6
+         mel     0.5676    0.7241    0.6364        58
+          nv     0.9637    0.9456    0.9545       533
+        vasc     1.0000    1.0000    1.0000         8
+
+    accuracy                         0.9103       747
+   macro avg     0.8707    0.8355    0.8379       747
+weighted avg     0.9205    0.9103    0.9131       747
+
+
+DONE. Outputs in /kaggle/working
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 47124 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 423974 bytes to __results__.html

@@ -1,0 +1,122 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Locating RAW HAM10000 dataset...
+
+Original Clinical Splits - Train: 7991 | Val: 1025 | Test: 999
+
+============================================================
+  TRAINING V53: CONVNEXT-ONLY CONTROL BASELINE
+============================================================
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  [EP 01/60] Val Acc: 0.1307 | Val F1: 0.0852 | 384s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 02/60] Val Acc: 0.2702 | Val F1: 0.1559 | 356s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 03/60] Val Acc: 0.4732 | Val F1: 0.2675 | 355s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 04/60] Val Acc: 0.6254 | Val F1: 0.4536 | 354s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 05/60] Val Acc: 0.6976 | Val F1: 0.5714 | 353s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 06/60] Val Acc: 0.7395 | Val F1: 0.6233 | 353s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 07/60] Val Acc: 0.7580 | Val F1: 0.6262 | 352s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 08/60] Val Acc: 0.7844 | Val F1: 0.6631 | 352s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 09/60] Val Acc: 0.8127 | Val F1: 0.6880 | 351s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 10/60] Val Acc: 0.8273 | Val F1: 0.6973 | 352s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 11/60] Val Acc: 0.8361 | Val F1: 0.7113 | 351s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 12/60] Val Acc: 0.8527 | Val F1: 0.7403 | 351s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 13/60] Val Acc: 0.8585 | Val F1: 0.7611 | 350s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 14/60] Val Acc: 0.8595 | Val F1: 0.7544 | 350s
+  [EP 15/60] Val Acc: 0.8634 | Val F1: 0.7587 | 350s
+  [EP 16/60] Val Acc: 0.8693 | Val F1: 0.7702 | 349s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 17/60] Val Acc: 0.8693 | Val F1: 0.7876 | 351s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 18/60] Val Acc: 0.8722 | Val F1: 0.7908 | 349s
+    *BEST CONVNEXT MODEL SAVED*
+  [EP 19/60] Val Acc: 0.8751 | Val F1: 0.7866 | 351s
+  [EP 20/60] Val Acc: 0.8761 | Val F1: 0.7852 | 350s
+  [EP 21/60] Val Acc: 0.8780 | Val F1: 0.7853 | 350s
+  [EP 22/60] Val Acc: 0.8761 | Val F1: 0.7789 | 350s
+  [EP 23/60] Val Acc: 0.8761 | Val F1: 0.7770 | 348s
+  [EP 24/60] Val Acc: 0.8771 | Val F1: 0.7778 | 348s
+  [EP 25/60] Val Acc: 0.8771 | Val F1: 0.7752 | 347s
+  [EP 26/60] Val Acc: 0.8732 | Val F1: 0.7658 | 347s
+  [EP 27/60] Val Acc: 0.8751 | Val F1: 0.7678 | 348s
+  [EP 28/60] Val Acc: 0.8751 | Val F1: 0.7531 | 348s
+  [EP 29/60] Val Acc: 0.8771 | Val F1: 0.7605 | 349s
+  [EP 30/60] Val Acc: 0.8741 | Val F1: 0.7544 | 346s
+  [EP 31/60] Val Acc: 0.8741 | Val F1: 0.7549 | 346s
+  [EP 32/60] Val Acc: 0.8771 | Val F1: 0.7622 | 348s
+  [EP 33/60] Val Acc: 0.8790 | Val F1: 0.7635 | 348s
+  EarlyStop triggered!
+
+============================================================
+  PHASE 3: SOTA DUAL-BENCHMARK INFERENCE
+============================================================
+
+--------------------------------------------------
+ EVALUATING: Standard Test Distribution (n=999)
+--------------------------------------------------
+Lesion-Level Accuracy: 0.9143 | Macro-F1: 0.8232
+
+              precision    recall  f1-score   support
+
+       akiec       0.78      0.81      0.79        26
+         bcc       0.79      0.96      0.87        28
+         bkl       0.95      0.82      0.88        88
+          df       1.00      0.50      0.67         6
+         mel       0.62      0.71      0.66        58
+          nv       0.96      0.96      0.96       533
+        vasc       1.00      0.88      0.93         8
+
+    accuracy                           0.91       747
+   macro avg       0.87      0.80      0.82       747
+weighted avg       0.92      0.91      0.92       747
+
+
+--------------------------------------------------
+ EVALUATING: Histo-Only Test Distribution (n=510)
+--------------------------------------------------
+Lesion-Level Accuracy: 0.7987 | Macro-F1: 0.6863
+
+              precision    recall  f1-score   support
+
+       akiec       0.78      0.81      0.79        26
+         bcc       0.79      0.96      0.87        28
+         bkl       0.93      0.75      0.83        56
+          df       0.00      0.00      0.00         2
+         mel       0.64      0.71      0.67        58
+          nv       0.83      0.84      0.84       125
+        vasc       1.00      0.67      0.80         3
+
+    accuracy                           0.80       298
+   macro avg       0.71      0.68      0.69       298
+weighted avg       0.80      0.80      0.80       298
+
+
+ALL TASKS COMPLETE. Check your output directory for dual confusion matrices.
+/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 32220 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 350860 bytes to __results__.html
