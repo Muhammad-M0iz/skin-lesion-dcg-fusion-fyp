@@ -1,0 +1,48 @@
+{
+ "final": {
+  "threshold": 0.5,
+  "accept_ham_val": 0.995,
+  "accept_ham_test_999": 0.997997997997998,
+  "accept_ham_test_as_screenshot": 0.997997997997998,
+  "ham_test_min_score": 0.24027837970941007,
+  "reject_dermnet_clinical": 0.995,
+  "n_dermnet_clinical": 400,
+  "reject_dermnet_acne": 0.9975,
+  "n_dermnet_acne": 400,
+  "reject_pad_ufes_phone_lesions": 0.985,
+  "n_pad_ufes_phone_lesions": 400,
+  "reject_faces_lfw": 1.0,
+  "n_faces_lfw": 400,
+  "reject_everyday_imagenette": 1.0,
+  "n_everyday_imagenette": 400,
+  "reject_screenshots_documents_synth": 1.0,
+  "n_screenshots_documents_synth": 100
+ },
+ "without_pad_in_training": {
+  "threshold": 0.5,
+  "accept_ham_val": 1.0,
+  "accept_ham_test_999": 1.0,
+  "accept_ham_test_as_screenshot": 1.0,
+  "ham_test_min_score": 0.8852654473340366,
+  "reject_dermnet_clinical": 1.0,
+  "n_dermnet_clinical": 400,
+  "reject_dermnet_acne": 0.995,
+  "n_dermnet_acne": 400,
+  "reject_pad_ufes_phone_lesions": 0.025,
+  "n_pad_ufes_phone_lesions": 400,
+  "reject_faces_lfw": 1.0,
+  "n_faces_lfw": 400,
+  "reject_everyday_imagenette": 1.0,
+  "n_everyday_imagenette": 400,
+  "reject_screenshots_documents_synth": 1.0,
+  "n_screenshots_documents_synth": 100
+ },
+ "counts": {
+  "pos_train": 4600,
+  "neg_train_dermnet_clinical": 1600,
+  "neg_train_pad_ufes_phone_lesions": 1600,
+  "neg_train_faces_lfw": 1600,
+  "neg_train_everyday_imagenette": 1600,
+  "neg_train_screenshots_documents_synth": 400
+ }
+}
