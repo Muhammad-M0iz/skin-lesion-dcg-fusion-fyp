@@ -23,6 +23,7 @@ This repository consolidates every executed training notebook, controlled ablati
 | **Table 5.7** (External Validation) | **ISIC 2018 Task 3 (1,512 images, zero retraining):** **86.97% acc**, **82.13% macro-F1**, **79.18% balanced acc** | [`eval_isic2018_external.py`](04_external_validation_isic2018/eval_isic2018_external.py), [`isic2018_results.json`](04_external_validation_isic2018/isic2018_results.json), [`cm_v45_isic2018_external.png`](04_external_validation_isic2018/cm_v45_isic2018_external.png) |
 | **Sec. 4.6 & Table 4.7** (Offline Mobile Edge) | **ConvNeXt-Femto FP16 ONNX (9.3 MB):** **90.23% lesion acc / 80.60% macro-F1** on 747 test lesions | [`train_mobile_femto.py`](05_mobile_edge_convnext_femto/train_mobile_femto.py), [`lesion_metrics.txt`](05_mobile_edge_convnext_femto/lesion_metrics.txt), [`convnext_femto_fp16.onnx`](05_mobile_edge_convnext_femto/convnext_femto_fp16.onnx) |
 | **Larger-Backbone Plateau Ablations** | **ConvNeXt-Base + DINOv2-Base (4-Tile TTA):** 94.38% lesion acc / **84.89% macro-F1** (only **+0.42% F1** over V45 Small at >3× compute)<br>**DINOv2 / ConvNeXt Solo & Concat:** 92.37% solo, 92.77% concat (still below V45 DCG) | [`01_ConvNeXt-Base_DINOv2-Base_4TileTTA_DCG_Kaggle.ipynb`](06_larger_backbone_ablations/01_ConvNeXt-Base_DINOv2-Base_4TileTTA_DCG_Kaggle.ipynb) ([`.log`](06_larger_backbone_ablations/01_ConvNeXt-Base_DINOv2-Base_4TileTTA_DCG_Kaggle.log))<br>[`02_DINOv2_ConvNeXt_Solo_and_Concat_Baselines_Kaggle.ipynb`](06_larger_backbone_ablations/02_DINOv2_ConvNeXt_Solo_and_Concat_Baselines_Kaggle.ipynb) ([`.log`](06_larger_backbone_ablations/02_DINOv2_ConvNeXt_Solo_and_Concat_Baselines_Kaggle.log)) |
+| **Sec. 4.5** (Web Deployment) | Live demo at **https://gated-fusion.app/**: upload dermoscopic images or evaluate any of the 747 held-out test lesions with the frozen V45 DCG model. Uploads pass a CLIP input gate (**99.8%** HAM10000 test accepted, **98.5–100%** non-dermoscopic images rejected) | [`07_web_frontend/`](07_web_frontend), [`08_web_server_hf_space/app.py`](08_web_server_hf_space/app.py), [`clip_gate_results.json`](08_web_server_hf_space/clip_gate_results.json) |
 
 ---
 
@@ -34,5 +35,34 @@ This repository consolidates every executed training notebook, controlled ablati
 ├── 03_fusion_ablations/              # Concat (CE & Focal), Learnable Alpha, Baseline DCG, Enhanced DCG + gate stats & Kaggle logs
 ├── 04_external_validation_isic2018/  # Zero-retraining evaluation on 1,512 ISIC 2018 Task 3 test images
 ├── 05_mobile_edge_convnext_femto/    # Offline Android ConvNeXt-Femto model, ONNX FP16 export & metrics
-└── 06_larger_backbone_ablations/     # ConvNeXt-Base + DINOv2-Base (4-Tile TTA) & DINOv2 solo/concat plateau evidence
+├── 06_larger_backbone_ablations/     # ConvNeXt-Base + DINOv2-Base (4-Tile TTA) & DINOv2 solo/concat plateau evidence
+├── 07_web_frontend/                  # React/Vite site deployed at https://gated-fusion.app/ (Vercel)
+└── 08_web_server_hf_space/           # Gradio backend (app.py) on Hugging Face Spaces ZeroGPU + CLIP input gate
 ```
+
+---
+
+## Web Server API
+
+The live demo backend runs on Hugging Face Spaces (ZeroGPU) and exposes a public Gradio API.
+
+- **Space:** https://huggingface.co/spaces/moiz300/gated-fusion
+- **API base URL:** https://moiz300-gated-fusion.hf.space
+- **Interactive API docs:** https://moiz300-gated-fusion.hf.space/?view=api
+- **Frontend:** https://gated-fusion.app/
+
+| Endpoint | Purpose |
+|---|---|
+| [`/get_grouped_lesions`](https://moiz300-gated-fusion.hf.space/?view=api) | List the 747 held-out test lesions grouped by class |
+| [`/evaluate_test_lesion`](https://moiz300-gated-fusion.hf.space/?view=api) | Run the frozen V45 DCG model on a test lesion and compare with its ground truth |
+| [`/get_lesion_thumbnails`](https://moiz300-gated-fusion.hf.space/?view=api) | Preview images for the lesion browser |
+| [`/predict_uploaded_images`](https://moiz300-gated-fusion.hf.space/?view=api) | Classify uploaded dermoscopic images (CLIP input gate → DCG, 8-view averaging) |
+
+```python
+from gradio_client import Client, handle_file
+client = Client("moiz300/gated-fusion")
+print(client.predict("HAM_0000239", api_name="/evaluate_test_lesion"))
+print(client.predict([handle_file("lesion.jpg")], api_name="/predict_uploaded_images"))
+```
+
+Full endpoint reference and input-gate results: [`08_web_server_hf_space/README.md`](08_web_server_hf_space/README.md).

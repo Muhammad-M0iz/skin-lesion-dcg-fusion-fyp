@@ -1,0 +1,208 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css" layer(base);
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  white-space: nowrap;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-paper-2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rule);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
+
+/* Extends a section's background to the screen edges beyond the page's maximum width. */
+.full-bleed {
+  box-shadow: 0 0 0 100vmax var(--band);
+  clip-path: inset(0 -100vmax);
+}
+
+/* Landing hero */
+.font-outfit {
+  font-family: "Outfit", var(--font-body);
+}
+
+.hero-panel {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(180deg, #E6EEEE 0%, #ECF1F0 55%, #F1F2ED 100%);
+}
+
+/* Circle grid behind the hero, fading out towards the edges, drifting very slowly. */
+.hero-panel::before {
+  content: '';
+  position: absolute;
+  inset: -40px;
+  z-index: -1;
+  background-image: radial-gradient(circle, rgb(15 94 115 / 0.22) 1.5px, transparent 2px);
+  background-size: 28px 28px;
+  -webkit-mask-image: radial-gradient(70% 80% at 60% 45%, black 20%, transparent 100%);
+  mask-image: radial-gradient(70% 80% at 60% 45%, black 20%, transparent 100%);
+  animation: hero-grid-drift 40s linear infinite;
+}
+
+/* Two soft colour blobs that breathe behind the content. */
+.hero-panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(40% 45% at 18% 30%, rgb(15 94 115 / 0.14) 0%, transparent 70%),
+    radial-gradient(35% 40% at 82% 75%, rgb(191 98 66 / 0.12) 0%, transparent 70%);
+  animation: hero-blob-breathe 14s ease-in-out infinite alternate;
+}
+
+@keyframes hero-grid-drift {
+  from { transform: translate(0, 0); }
+  to { transform: translate(28px, 28px); }
+}
+
+@keyframes hero-blob-breathe {
+  from { transform: scale(1) translate(0, 0); opacity: 0.9; }
+  to { transform: scale(1.08) translate(-2%, 2%); opacity: 1; }
+}
+
+/* Overlapping photo stack that never stops turning. Every card follows the same path
+   through four positions, a quarter of the loop apart. Easing slows each card near a
+   position, so a photo can still be seen at the front. */
+.hero-stack {
+  --slot-front: translate(17cqw, calc((100cqh - 48cqw) / 2 + 3cqh)) rotate(-2deg);
+  --slot-right: translate(30cqw, 1cqh) rotate(5deg) scale(0.8);
+  --slot-left: translate(-3cqw, 4cqh) rotate(-7deg) scale(0.78);
+  --slot-bottom: translate(31cqw, calc(100cqh - 48cqw)) rotate(4deg) scale(0.8);
+  position: relative;
+  container-type: size;
+  width: 100%;
+}
+
+.hero-stack-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 72cqw;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  padding: 6px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 18px 44px rgb(20 35 43 / 0.18);
+  will-change: transform;
+  animation: hero-stack-turn 16s ease-in-out infinite;
+}
+
+@keyframes hero-stack-turn {
+  0%, 100% { transform: var(--slot-front); z-index: 4; }
+  25% { transform: var(--slot-bottom); z-index: 1; }
+  50% { transform: var(--slot-left); z-index: 2; }
+  75% { transform: var(--slot-right); z-index: 3; }
+}
+
+.hero-stack-card[data-slot='1'] { animation-delay: -12s; }
+.hero-stack-card[data-slot='2'] { animation-delay: -8s; }
+.hero-stack-card[data-slot='3'] { animation-delay: -4s; }
+
+/* Each photo also keeps moving inside its card. */
+.hero-stack-photo {
+  animation: hero-stack-zoom 11s ease-in-out infinite alternate;
+}
+
+.hero-stack-card[data-slot='1'] .hero-stack-photo { animation-delay: -3s; }
+.hero-stack-card[data-slot='2'] .hero-stack-photo { animation-delay: -6s; }
+.hero-stack-card[data-slot='3'] .hero-stack-photo { animation-delay: -9s; }
+
+@keyframes hero-stack-zoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.09); }
+}
+
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+.hero-rise {
+  animation: hero-rise 900ms var(--ease-out) both;
+}
+
+/* Results section */
+.metric-feature {
+  background:
+    radial-gradient(90% 70% at 100% 0%, rgb(47 127 149 / 0.55) 0%, transparent 70%),
+    linear-gradient(160deg, #0F5E73 0%, #0B4A5B 100%);
+}
+
+.metric-bar {
+  transition: width 1400ms var(--ease-out);
+}
+
+.metric-ring {
+  transition: stroke-dashoffset 1600ms var(--ease-out);
+}
+
+/* Pipeline section: dashes travel along the connecting lines to show direction. */
+.pipeline-flow {
+  stroke-dasharray: 2 18;
+  animation: pipeline-flow 1.2s linear infinite;
+}
+
+@keyframes pipeline-flow {
+  to { stroke-dashoffset: -20; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipeline-flow,
+  .hero-rise,
+  .hero-panel::before,
+  .hero-panel::after {
+    animation: none;
+  }
+
+  .hero-stack-card,
+  .hero-stack-photo {
+    animation: none;
+  }
+
+  .hero-stack-card[data-slot='0'] { transform: var(--slot-front); z-index: 4; }
+  .hero-stack-card[data-slot='1'] { transform: var(--slot-right); z-index: 3; }
+  .hero-stack-card[data-slot='2'] { transform: var(--slot-left); z-index: 2; }
+  .hero-stack-card[data-slot='3'] { transform: var(--slot-bottom); z-index: 1; }
+}

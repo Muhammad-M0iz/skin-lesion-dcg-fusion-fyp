@@ -6,5 +6,6 @@ Thumbs.db
 *.pt
 *.pth
 *.ckpt
-.env
 kaggle.json
+config.bat
+node_modules

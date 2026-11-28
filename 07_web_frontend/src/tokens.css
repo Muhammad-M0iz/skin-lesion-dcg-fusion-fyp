@@ -1,0 +1,42 @@
+@theme static {
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem);
+  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --color-paper: #FFFFFF;
+  --color-paper-2: #F5F8FA;
+  --color-paper-3: #E9EFF2;
+  --color-surface-low: #F5F8FA;
+  --color-ink: #14232B;
+  --color-ink-2: #56676F;
+  --color-muted: #56676F;
+  --color-rule: #D9E2E7;
+  --color-accent: #0F5E73;
+  --color-primary-container: #0B4A5B;
+  --color-secondary: #56676F;
+  --color-secondary-container: #E3F1F5;
+  --color-malignant: #B42318;
+  --color-malignant-bg: #FEF3F2;
+  --color-premalignant: #B54708;
+  --color-premalignant-bg: #FFF6ED;
+  --color-benign: #067647;
+  --color-benign-bg: #ECFDF3;
+  --color-focus: #0F5E73;
+  --color-warning: #B54708;
+  --color-warning-bg: #FFF6ED;
+  --color-warning-border: #F9DBAF;
+  --font-display: "Libre Caslon Text", "Hanken Grotesk", Georgia, serif;
+  --font-body: "Hanken Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --tracking-display: -0.02em;
+}
+:root {
+  --space-3xl: 96px;
+}

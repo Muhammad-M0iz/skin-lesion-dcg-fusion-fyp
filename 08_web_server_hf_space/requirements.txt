@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+pillow
+numpy
+pandas
+huggingface_hub
+open_clip_torch
+gradio>=4.19.2
